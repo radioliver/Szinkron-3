@@ -1,0 +1,16 @@
+/*3. feladat*/
+.bg-header {
+    background-image: url(./assets/img/muffin.jpg);
+    height: 450px;
+}
+
+/*5. feladat*/
+.szoveg{
+    color: #42122a;
+}
+
+/*6. feladat*/
+#termekek, #szerencse{
+    background-color: #f7e1ae;
+}
+
